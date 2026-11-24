@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" aria-hidden="true">
+  <defs>
+    <linearGradient id="f" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c2185b"/><stop offset="0.5" stop-color="#7b2ff7"/><stop offset="1" stop-color="#2d9cdb"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#f)" opacity="0.35" d="M0 40 Q150 10 300 40 T600 40 T900 40 T1200 40 T1500 40 T1800 40 T2100 40 T2400 40 V90 H0Z">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="12s" repeatCount="indefinite"/>
+  </path>
+  <path fill="url(#f)" opacity="0.7" d="M0 58 Q100 40 200 58 T400 58 T600 58 T800 58 T1000 58 T1200 58 T1400 58 T1600 58 T1800 58 T2000 58 T2200 58 T2400 58 V90 H0Z">
+    <animateTransform attributeName="transform" type="translate" from="-400 0" to="0 0" dur="8s" repeatCount="indefinite"/>
+  </path>
+</svg>
