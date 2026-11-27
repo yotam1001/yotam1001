@@ -33,7 +33,7 @@ Most of them run offline, preview changes before making them, and never touch yo
 - 🤝 **Jams**: one shared queue, listened to in sync with friends
 - 🔒 Encrypted local session, no analytics
 
-**30 releases · 800+ downloads · ⭐ 11**
+**30 releases · 800+ downloads · ⭐ 12**
 
 [![Download](https://img.shields.io/badge/Download-Tide-c2185b?style=for-the-badge)](https://github.com/yotam1001/tide-music/releases/latest)
 
