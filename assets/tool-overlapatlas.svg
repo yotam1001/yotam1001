@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="172" viewBox="0 0 580 172" role="img" aria-label="OverlapAtlas: Compares folder trees by content, with SHA-256 and Jaccard similarity.">
+<defs>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#1c2330"/></pattern>
+  <radialGradient id="g1" cx="0.92" cy="0.05" r="0.6"><stop offset="0" stop-color="#ffb547" stop-opacity="0.20"/><stop offset="1" stop-color="#ffb547" stop-opacity="0"/></radialGradient>
+  <radialGradient id="g2" cx="0.02" cy="1" r="0.6"><stop offset="0" stop-color="#ffb547" stop-opacity="0.13"/><stop offset="1" stop-color="#ffb547" stop-opacity="0"/></radialGradient>
+  <clipPath id="cardclip"><rect width="580" height="172" rx="16"/></clipPath>
+  
+</defs>
+<g clip-path="url(#cardclip)">
+<rect width="580" height="172" fill="#0a0d13"/>
+<rect width="580" height="172" fill="url(#dots)"/>
+<rect width="580" height="172" fill="url(#g1)"/>
+<rect width="580" height="172" fill="url(#g2)"/>
+</g>
+<rect x="0.5" y="0.5" width="579" height="171" rx="16" fill="none" stroke="#232b3a"/><rect x="0" y="24" width="4" height="124" rx="2" fill="#ffb547"/><circle cx="32" cy="36" r="4" fill="#ffb547"><animate attributeName="opacity" values="1;0.35;1" dur="3.5s" repeatCount="indefinite"/></circle><text x="44" y="41" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" fill="#ffb547" letter-spacing="2.5">FILES</text><text x="26" y="78" font-family="'Segoe UI','Inter',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="25" font-weight="800" fill="#e8ecf2" letter-spacing="-0.5">OverlapAtlas</text><text x="26" y="106" font-family="'Segoe UI','Inter',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="400" fill="#9aa4b2" >Compares folder trees by content,</text><text x="26" y="126" font-family="'Segoe UI','Inter',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="400" fill="#9aa4b2" >with SHA-256 and Jaccard similarity.</text><rect x="26" y="140" width="65" height="24" rx="12" fill="#5d6778" fill-opacity="0.12" stroke="#5d6778" stroke-opacity="0.45"/><text x="36" y="156.5" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#5d6778" >python</text>
+</svg>
