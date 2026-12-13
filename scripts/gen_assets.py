@@ -192,6 +192,8 @@ def stats():
     save("stats.svg", W, H, b, "48 Tide releases, 1,400+ downloads, 3 merged upstream PRs, 2 conjectures from 1993 disproved")
 
 # ---------------------------------------------------------------- Tide banner
+TIDE_STARS = 14
+
 def tide():
     W, H = 1200, 330
     defs = EQ_GRAD + f'''<linearGradient id="art" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{PINK}"/><stop offset="1" stop-color="#6a2cff"/></linearGradient>
@@ -202,7 +204,18 @@ def tide():
     b += t(48, 160, "A native YouTube Music player for Windows and macOS.", 18, MUTE, SANS)
     b += t(48, 186, "No browser running in the background. Light enough to keep open while gaming.", 15, DIM, SANS)
     b += chips(48, 210, ["karaoke lyrics", "mini player", "bit-perfect", "crossfade", "Jams"], PINK)
-    b += t(48, 284, "48 releases  ·  1,400+ downloads  ·  no analytics", 14, MUTE)
+    # star row: a twinkling star and the GitHub star count
+    star = "M0 -10 L2.9 -3.1 L10 -3.1 L4.3 1.2 L6.2 8.1 L0 4 L-6.2 8.1 L-4.3 1.2 L-10 -3.1 L-2.9 -3.1 Z"
+    b += (f'<g transform="translate(60 262)"><path d="{star}" fill="{AMBER}">'
+          f'<animateTransform attributeName="transform" type="scale" values="1;1.25;1" dur="2.4s" repeatCount="indefinite"/>'
+          f'<animate attributeName="opacity" values="1;0.6;1" dur="2.4s" repeatCount="indefinite"/></path></g>')
+    b += f'<text x="80" y="268" font-family="{SANS}" font-size="17" font-weight="700" fill="{TXT}">{TIDE_STARS} stars <tspan font-weight="400" fill="{MUTE}">on GitHub</tspan></text>'
+    rnd = random.Random(9)
+    for i in range(7):
+        sx, sy, d = 268 + i * 20 + rnd.uniform(-4, 4), 262 + rnd.uniform(-6, 4), rnd.uniform(1.6, 3.2)
+        b += (f'<g transform="translate({sx:.0f} {sy:.0f}) scale(0.45)"><path d="{star}" fill="{AMBER}" opacity="0.2">'
+              f'<animate attributeName="opacity" values="0.15;0.9;0.15" dur="{d:.1f}s" begin="{i*0.35:.2f}s" repeatCount="indefinite"/></path></g>')
+    b += t(48, 302, "48 releases  ·  1,400+ downloads  ·  no analytics", 14, MUTE)
     # player widget
     x0, y0 = 700, 40
     b += f'<rect x="{x0}" y="{y0}" width="456" height="250" rx="14" fill="{PANEL}" stroke="{LINE}"/>'
@@ -227,7 +240,7 @@ def tide():
                   f'keyTimes="0;{start:.3f};{end:.3f};0.9;1" dur="{period}s" repeatCount="indefinite"/></tspan> ')
     b += f'<text x="{x0+30}" y="{y0+176}" font-family="{SANS}" font-size="24" font-weight="700" xml:space="preserve">{spans.strip()}</text>'
     b += eq_bars(x0 + 30, y0 + 226, 44, 5, 4.4, 3, 26, "eq", opacity=0.85, seed=11)
-    save("tide.svg", W, H, b, "Tide: a native YouTube Music player for Windows and macOS, written in Rust. 48 releases, 1,400+ downloads.")
+    save("tide.svg", W, H, b, "Tide: a native YouTube Music player for Windows and macOS, written in Rust. 14 stars, 48 releases, 1,400+ downloads.")
 
 # ---------------------------------------------------------------- Fireplace banner
 def fireplace():
