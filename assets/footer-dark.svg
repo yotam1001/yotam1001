@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="60" viewBox="0 0 1200 60" aria-hidden="true">
+  <line x1="200" y1="30" x2="540" y2="30" stroke="#4a3c36"/>
+  <line x1="660" y1="30" x2="1000" y2="30" stroke="#4a3c36"/>
+  <text x="600" y="36" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" fill="#a8988a">thanks for reading</text>
+</svg>
