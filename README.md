@@ -15,7 +15,7 @@ I'm a student developer. I build **fast native apps** and **tools that are hones
 <table>
 <tr>
 <td width="50%"><a href="https://github.com/yotam1001/tide-music"><img src="https://raw.githubusercontent.com/yotam1001/tide-music/main/docs/screenshots/readme/home.png" alt="Tide home screen"></a></td>
-<td width="50%"><a href="https://github.com/yotam1001/fireplace"><img src="https://raw.githubusercontent.com/yotam1001/fireplace/main/docs/media/library.png" alt="Fireplace library"></a></td>
+<td width="50%"><a href="https://github.com/yotam1001/fireplace"><img src="https://raw.githubusercontent.com/yotam1001/fireplace/master/docs/media/library.png" alt="Fireplace library"></a></td>
 </tr>
 <tr>
 <td align="center"><a href="https://github.com/yotam1001/tide-music/releases/latest"><b>Download Tide →</b></a></td>
