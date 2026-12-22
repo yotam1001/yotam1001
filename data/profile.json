@@ -1,0 +1,57 @@
+{
+  "tide": {
+    "stars": 21,
+    "releases": 49,
+    "downloads": 1700
+  },
+  "prs": [
+    {
+      "repo": "microsoft/winget-pkgs",
+      "number": 463557,
+      "summary": "package Tide for the Windows Package Manager",
+      "state": "merged"
+    },
+    {
+      "repo": "LuckyIYI/fast-collision-detection",
+      "number": 84,
+      "summary": "st-knn tables from rest geometry: better edge recall, same kernels",
+      "state": "merged"
+    },
+    {
+      "repo": "cubrid-lab/pycubrid",
+      "number": 515,
+      "summary": "reject malformed stored-procedure names before SQL runs",
+      "state": "merged"
+    },
+    {
+      "repo": "inflop/music-library-tagger",
+      "number": 10,
+      "summary": "skip hidden directories when analysing an album",
+      "state": "merged"
+    },
+    {
+      "repo": "eladmoshe/text-enhancer",
+      "number": 8,
+      "summary": "respect configured token limits and timeouts",
+      "state": "merged"
+    },
+    {
+      "repo": "magenta/magenta-realtime",
+      "number": 117,
+      "summary": "PyTorch backend: real-time MRT2 on Windows and Linux GPUs",
+      "state": "open"
+    },
+    {
+      "repo": "karakeep-app/karakeep",
+      "number": 3132,
+      "summary": "opt-in offline copies of recent articles on mobile",
+      "state": "open"
+    },
+    {
+      "repo": "craigpnnl/dnp3py",
+      "number": 214,
+      "summary": "keep unsupported NO_ACK requests silent, with regression tests",
+      "state": "open"
+    }
+  ]
+}

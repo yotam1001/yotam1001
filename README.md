@@ -91,6 +91,7 @@ Also: **[Starry Pixel](https://github.com/yotam1001/t3-starry-pixel)**, a pixel-
 <img src="assets/upstream.svg" alt="Upstream pull requests: 5 merged, 3 in review" width="100%">
 
 <sub>
+<!-- prs:start -->
 <a href="https://github.com/microsoft/winget-pkgs/pull/463557">winget-pkgs#463557</a> ·
 <a href="https://github.com/LuckyIYI/fast-collision-detection/pull/84">fast-collision-detection#84</a> ·
 <a href="https://github.com/cubrid-lab/pycubrid/pull/515">pycubrid#515</a> ·
@@ -99,6 +100,7 @@ Also: **[Starry Pixel](https://github.com/yotam1001/t3-starry-pixel)**, a pixel-
 <a href="https://github.com/magenta/magenta-realtime/pull/117">magenta-realtime#117</a> ·
 <a href="https://github.com/karakeep-app/karakeep/pull/3132">karakeep#3132</a> ·
 <a href="https://github.com/craigpnnl/dnp3py/pull/214">dnp3py#214</a>
+<!-- prs:end -->
 <br>Each PR says how it was tested, what its limits are, and where AI assistance was used.
 </sub>
 
