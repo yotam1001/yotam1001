@@ -171,7 +171,7 @@ def header():
 def stats():
     W, H = 1200, 128
     b = card_bg(W, H, glow1=AMBER, glow2=PINK)
-    items = [(48, "", "Tide releases", PINK), (1400, "+", "downloads", AMBER), (3, "", "merged upstream PRs", GREEN), (2, "", "1993 conjectures disproved", CYAN)]
+    items = [(49, "", "Tide releases", PINK), (1700, "+", "downloads", AMBER), (5, "", "merged upstream PRs", GREEN), (2, "", "1993 conjectures disproved", CYAN)]
     cw = W / 4
     for i, (n, suf, label, col) in enumerate(items):
         cx = cw * i + cw / 2
@@ -189,10 +189,10 @@ def stats():
         b += t(cx, 100, label, 14, MUTE, SANS, extra='text-anchor="middle"')
         if i:
             b += f'<path d="M{cw*i} 28 v72" stroke="{LINE}"/>'
-    save("stats.svg", W, H, b, "48 Tide releases, 1,400+ downloads, 3 merged upstream PRs, 2 conjectures from 1993 disproved")
+    save("stats.svg", W, H, b, "49 Tide releases, 1,700+ downloads, 5 merged upstream PRs, 2 conjectures from 1993 disproved")
 
 # ---------------------------------------------------------------- Tide banner
-TIDE_STARS = 14
+TIDE_STARS = 22
 
 def tide():
     W, H = 1200, 330
@@ -215,7 +215,7 @@ def tide():
         sx, sy, d = 268 + i * 20 + rnd.uniform(-4, 4), 262 + rnd.uniform(-6, 4), rnd.uniform(1.6, 3.2)
         b += (f'<g transform="translate({sx:.0f} {sy:.0f}) scale(0.45)"><path d="{star}" fill="{AMBER}" opacity="0.2">'
               f'<animate attributeName="opacity" values="0.15;0.9;0.15" dur="{d:.1f}s" begin="{i*0.35:.2f}s" repeatCount="indefinite"/></path></g>')
-    b += t(48, 302, "48 releases  ·  1,400+ downloads  ·  no analytics", 14, MUTE)
+    b += t(48, 302, "49 releases  ·  1,700+ downloads  ·  on winget  ·  no analytics", 14, MUTE)
     # player widget
     x0, y0 = 700, 40
     b += f'<rect x="{x0}" y="{y0}" width="456" height="250" rx="14" fill="{PANEL}" stroke="{LINE}"/>'
@@ -240,7 +240,7 @@ def tide():
                   f'keyTimes="0;{start:.3f};{end:.3f};0.9;1" dur="{period}s" repeatCount="indefinite"/></tspan> ')
     b += f'<text x="{x0+30}" y="{y0+176}" font-family="{SANS}" font-size="24" font-weight="700" xml:space="preserve">{spans.strip()}</text>'
     b += eq_bars(x0 + 30, y0 + 226, 44, 5, 4.4, 3, 26, "eq", opacity=0.85, seed=11)
-    save("tide.svg", W, H, b, "Tide: a native YouTube Music player for Windows and macOS, written in Rust. 14 stars, 48 releases, 1,400+ downloads.")
+    save("tide.svg", W, H, b, "Tide: a native YouTube Music player for Windows and macOS, written in Rust. 22 stars, 49 releases, 1,700+ downloads, on winget.")
 
 # ---------------------------------------------------------------- Fireplace banner
 def fireplace():
@@ -349,13 +349,14 @@ def math_card():
 
 # ---------------------------------------------------------------- upstream git graph
 PRS = [
+    ("microsoft/winget-pkgs", "#463557", "package Tide for the Windows Package Manager", "merged"),
     ("LuckyIYI/fast-collision-detection", "#84", "st-knn tables from rest geometry: better edge recall, same kernels", "merged"),
     ("cubrid-lab/pycubrid", "#515", "reject malformed stored-procedure names before SQL runs", "merged"),
+    ("inflop/music-library-tagger", "#10", "skip hidden directories when analysing an album", "merged"),
     ("eladmoshe/text-enhancer", "#8", "respect configured token limits and timeouts", "merged"),
     ("magenta/magenta-realtime", "#117", "PyTorch backend: real-time MRT2 on Windows and Linux GPUs", "open"),
     ("karakeep-app/karakeep", "#3132", "opt-in offline copies of recent articles on mobile", "open"),
     ("craigpnnl/dnp3py", "#214", "keep unsupported NO_ACK requests silent, with regression tests", "open"),
-    ("microsoft/winget-pkgs", "#463557", "package Tide for the Windows Package Manager", "open"),
 ]
 def upstream():
     rowh = 46
@@ -383,7 +384,7 @@ def upstream():
         pill = (f'<rect x="{W-40-pill_w}" y="{y-12}" width="{pill_w}" height="24" rx="12" fill="{col}" fill-opacity="0.15" stroke="{col}" stroke-opacity="0.6"/>'
                 + t(W - 40 - pill_w / 2, y + 4.5, st, 12, col, MONO, 700, 'text-anchor="middle"'))
         b += g + f'<g opacity="0">{appear(begin+0.2, 0.4)}{line}{pill}</g>'
-    save("upstream.svg", W, H, b, "Upstream pull requests: 3 merged (fast-collision-detection, pycubrid, text-enhancer), 4 in review (magenta-realtime, karakeep, dnp3py, winget-pkgs).")
+    save("upstream.svg", W, H, b, "Upstream pull requests: 5 merged (winget-pkgs, fast-collision-detection, pycubrid, music-library-tagger, text-enhancer), 3 in review (magenta-realtime, karakeep, dnp3py).")
 
 # ---------------------------------------------------------------- section titles
 def section(slug, num, title, sub, col):

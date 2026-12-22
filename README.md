@@ -1,6 +1,6 @@
 <img src="assets/header.svg" alt="Yotam Moshe. Native apps, careful tools, and the occasional counterexample." width="100%">
 
-<img src="assets/stats.svg" alt="48 Tide releases, 1,400+ downloads, 3 merged upstream PRs, 2 conjectures from 1993 disproved" width="100%">
+<img src="assets/stats.svg" alt="49 Tide releases, 1,700+ downloads, 5 merged upstream PRs, 2 conjectures from 1993 disproved" width="100%">
 
 I'm a student developer. I build **fast native apps** and **tools that are honest about what they do**: most run offline, preview a change before making it, and leave your originals alone.
 
@@ -22,6 +22,8 @@ I'm a student developer. I build **fast native apps** and **tools that are hones
 <td align="center"><a href="https://github.com/yotam1001/fireplace-releases/releases/latest"><b>Download Fireplace →</b></a></td>
 </tr>
 </table>
+
+On Windows, Tide also installs with `winget install TideMusic.Tide`.
 
 **[Grove](https://github.com/yotam1001/grove)** is Tide's Spotify sibling (early beta). It shares Tide's playback and Jam crates, so Tide and Grove users can join the same listening room.
 
@@ -71,7 +73,7 @@ With [@BoazCohenJ](https://github.com/BoazCohenJ), [@idangnlv](https://github.co
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/yotam1001/t3code-sumi"><img src="https://raw.githubusercontent.com/yotam1001/t3code-sumi/main/media/screenshot.png" alt="Sumi ink-wash theme"></a>
-<br><b><a href="https://github.com/yotam1001/t3code-sumi">Sumi</a></b>: a living ink-wash theme for T3 Code in WebGL. The wind rises while the agent works.
+<br><b><a href="https://github.com/yotam1001/t3code-sumi">Sumi</a></b>: a living ink-wash theme for T3 Code in WebGL. The wind rises while the agent works. There is also a <a href="https://github.com/yotam1001/t3code-sumi-classic">version for custom frontends</a>.
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/yotam1001/t3-ring-trails"><img src="https://raw.githubusercontent.com/yotam1001/t3-ring-trails/main/media/demo.gif" alt="Ring Trails animated ASCII theme"></a>
@@ -86,16 +88,17 @@ Also: **[Starry Pixel](https://github.com/yotam1001/t3-starry-pixel)**, a pixel-
 
 <img src="assets/sec-upstream.svg" alt="05 Upstream" width="100%">
 
-<img src="assets/upstream.svg" alt="Upstream pull requests: 3 merged, 4 in review" width="100%">
+<img src="assets/upstream.svg" alt="Upstream pull requests: 5 merged, 3 in review" width="100%">
 
 <sub>
+<a href="https://github.com/microsoft/winget-pkgs/pull/463557">winget-pkgs#463557</a> ·
 <a href="https://github.com/LuckyIYI/fast-collision-detection/pull/84">fast-collision-detection#84</a> ·
 <a href="https://github.com/cubrid-lab/pycubrid/pull/515">pycubrid#515</a> ·
+<a href="https://github.com/inflop/music-library-tagger/pull/10">music-library-tagger#10</a> ·
 <a href="https://github.com/eladmoshe/text-enhancer/pull/8">text-enhancer#8</a> ·
 <a href="https://github.com/magenta/magenta-realtime/pull/117">magenta-realtime#117</a> ·
 <a href="https://github.com/karakeep-app/karakeep/pull/3132">karakeep#3132</a> ·
-<a href="https://github.com/craigpnnl/dnp3py/pull/214">dnp3py#214</a> ·
-<a href="https://github.com/microsoft/winget-pkgs/pull/463557">winget-pkgs#463557</a>
+<a href="https://github.com/craigpnnl/dnp3py/pull/214">dnp3py#214</a>
 <br>Each PR says how it was tested, what its limits are, and where AI assistance was used.
 </sub>
 
