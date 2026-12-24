@@ -1,6 +1,6 @@
 <img src="assets/header.svg" alt="Yotam Moshe. Native apps, careful tools, and the occasional counterexample." width="100%">
 
-<img src="assets/stats.svg" alt="51 Tide releases, 1,900+ downloads, 5 merged upstream PRs, 2 conjectures from 1993 disproved" width="100%">
+<img src="assets/stats.svg" alt="51 Tide releases, 2,000+ downloads, 5 merged upstream PRs, 2 conjectures from 1993 disproved" width="100%">
 
 I'm a student developer. I build **fast native apps** and **tools that are honest about what they do**: most run offline, preview a change before making it, and leave your originals alone.
 
