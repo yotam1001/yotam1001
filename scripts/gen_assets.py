@@ -207,7 +207,7 @@ def tide():
     b = card_bg(W, H, defs, glow1=PINK, glow2="#6a2cff")
     b += t(48, 62, "FEATURED · RUST + SLINT", 12, PINK, extra='letter-spacing="2.5"')
     b += t(46, 122, "Tide", 64, TXT, SANS, 800, 'letter-spacing="-2"')
-    b += t(48, 160, "A native YouTube Music player for Windows and macOS.", 18, MUTE, SANS)
+    b += t(48, 160, "A native YouTube Music player for Windows, macOS, and Linux.", 18, MUTE, SANS)
     b += t(48, 186, "No browser running in the background. Light enough to keep open while gaming.", 15, DIM, SANS)
     b += chips(48, 210, ["karaoke lyrics", "mini player", "bit-perfect", "crossfade", "Jams"], PINK)
     # star row: a twinkling star and the GitHub star count
@@ -221,7 +221,7 @@ def tide():
         sx, sy, d = 268 + i * 20 + rnd.uniform(-4, 4), 262 + rnd.uniform(-6, 4), rnd.uniform(1.6, 3.2)
         b += (f'<g transform="translate({sx:.0f} {sy:.0f}) scale(0.45)"><path d="{star}" fill="{AMBER}" opacity="0.2">'
               f'<animate attributeName="opacity" values="0.15;0.9;0.15" dur="{d:.1f}s" begin="{i*0.35:.2f}s" repeatCount="indefinite"/></path></g>')
-    b += t(48, 302, f"{RELEASES} releases  ·  {DOWNLOADS:,}+ downloads  ·  on winget  ·  no analytics", 14, MUTE)
+    b += t(48, 302, f"{RELEASES} releases  ·  {DOWNLOADS:,}+ downloads  ·  winget & Scoop  ·  no analytics", 14, MUTE)
     # player widget
     x0, y0 = 700, 40
     b += f'<rect x="{x0}" y="{y0}" width="456" height="250" rx="14" fill="{PANEL}" stroke="{LINE}"/>'
@@ -246,7 +246,7 @@ def tide():
                   f'keyTimes="0;{start:.3f};{end:.3f};0.9;1" dur="{period}s" repeatCount="indefinite"/></tspan> ')
     b += f'<text x="{x0+30}" y="{y0+176}" font-family="{SANS}" font-size="24" font-weight="700" xml:space="preserve">{spans.strip()}</text>'
     b += eq_bars(x0 + 30, y0 + 226, 44, 5, 4.4, 3, 26, "eq", opacity=0.85, seed=11)
-    save("tide.svg", W, H, b, f"Tide: a native YouTube Music player for Windows and macOS, written in Rust. {STARS} stars, {RELEASES} releases, {DOWNLOADS:,}+ downloads, on winget.")
+    save("tide.svg", W, H, b, f"Tide: a native YouTube Music player for Windows, macOS, and Linux, written in Rust. {STARS} stars, {RELEASES} releases, {DOWNLOADS:,}+ downloads, on winget and Scoop.")
 
 # ---------------------------------------------------------------- Fireplace banner
 def fireplace():

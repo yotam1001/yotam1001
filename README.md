@@ -1,6 +1,6 @@
 <img src="assets/header.svg" alt="Yotam Moshe. Native apps, careful tools, and the occasional counterexample." width="100%">
 
-<img src="assets/stats.svg" alt="52 Tide releases, 2,200+ downloads, 5 merged upstream PRs, 2 conjectures from 1993 disproved" width="100%">
+<img src="assets/stats.svg" alt="53 Tide releases, 2,400+ downloads, 5 merged upstream PRs, 2 conjectures from 1993 disproved" width="100%">
 
 I'm a student developer. I build **fast native apps** and **tools that are honest about what they do**: most run offline, preview a change before making it, and leave your originals alone.
 
@@ -8,22 +8,22 @@ I'm a student developer. I build **fast native apps** and **tools that are hones
 
 <img src="assets/sec-apps.svg" alt="01 Apps" width="100%">
 
-<a href="https://github.com/yotam1001/tide-music"><img src="assets/tide.svg" alt="Tide: a native YouTube Music player for Windows and macOS, written in Rust" width="100%"></a>
+<a href="https://github.com/yotam1001/tide-music"><img src="assets/tide.svg" alt="Tide: a native YouTube Music player for Windows, macOS, and Linux, written in Rust" width="100%"></a>
 
 <a href="https://github.com/yotam1001/fireplace"><img src="assets/fireplace.svg" alt="Fireplace: a launcher for PC games without one, with automatic save backups to your own Google Drive" width="100%"></a>
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/yotam1001/tide-music"><img src="https://raw.githubusercontent.com/yotam1001/tide-music/main/docs/screenshots/readme/home.png" alt="Tide home screen"></a></td>
+<td width="50%"><a href="https://github.com/yotam1001/tide-music"><img src="https://raw.githubusercontent.com/yotam1001/tide-music/main/docs/readme/app.webp" alt="Tide 1.0 home screen"></a></td>
 <td width="50%"><a href="https://github.com/yotam1001/fireplace"><img src="https://raw.githubusercontent.com/yotam1001/fireplace/master/docs/media/library.png" alt="Fireplace library"></a></td>
 </tr>
 <tr>
-<td align="center"><a href="https://github.com/yotam1001/tide-music/releases/latest"><b>Download Tide →</b></a></td>
+<td align="center"><a href="https://github.com/yotam1001/tide-music/releases/latest"><b>Download Tide →</b></a> &nbsp;·&nbsp; <a href="https://tide-music-links.netlify.app">website</a></td>
 <td align="center"><a href="https://github.com/yotam1001/fireplace-releases/releases/latest"><b>Download Fireplace →</b></a></td>
 </tr>
 </table>
 
-On Windows, Tide also installs with `winget install TideMusic.Tide`.
+On Windows, Tide also installs with `winget install TideMusic.Tide` or via [Scoop](https://github.com/yotam1001/tide-music/blob/main/docs/SCOOP.md).
 
 **[Grove](https://github.com/yotam1001/grove)** is Tide's Spotify sibling (early beta). It shares Tide's playback and Jam crates, so Tide and Grove users can join the same listening room.
 
@@ -50,7 +50,7 @@ On Windows, Tide also installs with `winget install TideMusic.Tide`.
 </tr>
 </table>
 
-<sub>Cards with a live demo link to the demo; the source is one click further. Also: <a href="https://github.com/yotam1001/type-along">type along</a>, typing practice over any YouTube video.</sub>
+<sub>Cards with a live demo link to the demo; the source is one click further. Also: <a href="https://github.com/yotam1001/type-along">type along</a>, typing practice over any YouTube video, and <a href="https://github.com/yotam1001/shower-meter">shower-meter</a>, a T3 Code skill that turns AI usage into showers.</sub>
 
 <br><br>
 
